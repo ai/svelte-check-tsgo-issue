@@ -1,0 +1,19 @@
+{
+  "name": "@slowreader/web",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "svelte-check --tsgo",
+    "expected": "svelte-check",
+    "build": "vite build ."
+  },
+  "dependencies": {
+    "@sveltejs/vite-plugin-svelte": "^7.0.0",
+    "@typescript/native-preview": "7.0.0-dev.20260318.1",
+    "lightningcss": "1.32.0",
+    "svelte": "5.54.0",
+    "typescript": "5.9.3",
+    "vite": "8.0.0",
+    "svelte-check": "4.4.5"
+  }
+}

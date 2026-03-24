@@ -1,0 +1,3 @@
+dist/
+.svelte-check/
+node_modules/
